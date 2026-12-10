@@ -1,3 +1,5 @@
+# Made by Minesian. Github: github.com/Minesian
+
 # prime detector
 def is_prime():
 
@@ -33,15 +35,22 @@ def is_prime():
     else:
         print(f"{n} is prime.")
 
-is_prime()
+#redo
+running = True
 
-# redo
-while True:
-    recon = input("Check another number? (y/n): " ).lower()
-    if recon == "y":
-        is_prime()
-    elif recon == "n":
-        print("Done.")
-        break
-    else:  
-        print("Invalid input. Enter 'y' or 'n'.")
+while running:
+
+    is_prime()
+
+    while True:
+        again = input("Check another number? (y/n): ")
+        if again == "y":
+            break
+
+        if again == "n":
+            running = False
+            print("Done.")
+            break
+
+        else:  
+            print("Invalid input. Please enter 'y' or 'n'.")
